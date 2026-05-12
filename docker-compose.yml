@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    container_name: candidatos-api
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - .:/app
+      - /app/node_modules

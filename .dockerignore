@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+.env
+.env.*
+.git
+.gitignore
+.vscode
+.idea
+Dockerfile
+.dockerignore
+docker-compose*.yml
+README.md
+*.md
+coverage
+.nyc_output
+.DS_Store
+Thumbs.db

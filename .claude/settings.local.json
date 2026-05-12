@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(docker --version)",
+      "Bash(docker info *)",
+      "Bash(curl -s https://ifconfig.me)",
+      "Bash(where fly *)",
+      "Bash(where flyctl *)"
+    ]
+  }
+}
